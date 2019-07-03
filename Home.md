@@ -24,7 +24,7 @@ cd ~/LibreELEC.tv
 
 Set the LibreELEC version to compile
 ```
-git checkout 9.0.1
+git checkout 9.0.2
 ```
 Choose the PROJECT and ARCH to compile for raspberry pi3
 ```
@@ -39,7 +39,10 @@ Build Kernel
 PROJECT=RPi DEVICE=RPi2 ARCH=arm ./scripts/build linux
 ```
 Replace stv0900.ko with modified file
-
+```
+find . -name "*.ko"
+find . -name "stv*.ko"
+```
 Start compiling
 Run this section as a normal user (not as root user or with using sudo)
 
