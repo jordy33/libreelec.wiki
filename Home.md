@@ -34,14 +34,16 @@ Download package source code
 ```
 PROJECT=Generic ARCH=x86_64 tools/download-tool
 ```
-Build Kernel
+Build Kernel & compile
 ```
 PROJECT=RPi DEVICE=RPi2 ARCH=arm ./scripts/build linux
+PROJECT=RPi DEVICE=RPi2 ARCH=arm make
 ```
 Replace stv0900.ko with modified file
 ```
 find . -name "*.ko"
 find . -name "stv*.ko"
+
 ```
 Start compiling
 Run this section as a normal user (not as root user or with using sudo)
